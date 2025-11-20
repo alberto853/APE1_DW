@@ -1,0 +1,237 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.6;
+    color: #222;
+    background: radial-gradient(circle at top left, #a8e6cf, #f0f4f2 40%, #d0f0e0 80%);
+    min-height: 100vh;
+}
+
+
+main {
+    max-width: 960px;
+    margin: 2.5rem auto;
+    padding: 2rem;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 1rem;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+
+header {
+    background: linear-gradient(135deg, #0f5132, #198754);
+    color: #ffffff;
+    padding: 1.5rem 1rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+header h1 {
+    text-align: center;
+    font-size: 1.8rem;
+    margin-bottom: 0.8rem;
+    letter-spacing: 0.03em;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: #e9f7ef;
+    font-weight: 600;
+    padding: 0.4rem 0.9rem;
+    border-radius: 999px;
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.15s ease;
+}
+
+nav a:hover,
+nav a:focus {
+    background-color: #e9f7ef;
+    color: #0f5132;
+    transform: translateY(-1px);
+}
+
+
+section {
+    margin-bottom: 2rem;
+}
+
+section h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: #0f5132;
+    border-left: 5px solid #198754;
+    padding-left: 0.6rem;
+}
+
+article p {
+    margin-bottom: 0.8rem;
+}
+
+figure {
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+figure img {
+    border-radius: 50%;
+    max-width: 180px;
+    height: auto;
+    border: 4px solid #198754;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+figure figcaption {
+    margin-top: 0.4rem;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+ul {
+    margin-left: 1.2rem;
+    padding-left: 0.5rem;
+}
+
+ul li {
+    margin-bottom: 0.4rem;
+}
+
+form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem 1.5rem;
+}
+
+textarea,
+form > div:last-child {
+    grid-column: 1 / -1;
+}
+
+form label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.3rem;
+    color: #133030;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 0.55rem 0.7rem;
+    border-radius: 0.55rem;
+    border: 1px solid #b0c4b1;
+    font-size: 0.95rem;
+    background-color: #f8fff9;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #198754;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 3px rgba(25, 135, 84, 0.25);
+}
+
+textarea {
+    resize: vertical;
+    min-height: 140px;
+}
+
+button[type="submit"] {
+    display: inline-block;
+    padding: 0.7rem 1.8rem;
+    border-radius: 999px;
+    border: none;
+    cursor: pointer;
+    background: linear-gradient(135deg, #198754, #32a754);
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.18);
+    transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
+}
+
+button[type="submit"]:hover {
+    filter: brightness(1.05);
+    transform: translateY(-1px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.22);
+}
+
+button[type="submit"]:active {
+    transform: translateY(0);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.18);
+}
+
+
+section[aria-label="Mensajes de error"] {
+    border-radius: 0.75rem;
+    padding: 0.9rem 1rem;
+    margin-bottom: 1.2rem;
+    background-color: #f8d7da;
+    border: 1px solid #f5c2c7;
+    color: #842029;
+}
+
+section[aria-label="Mensajes de error"] h3 {
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+}
+
+section[aria-label="Mensajes de error"] ul {
+    margin-left: 1.2rem;
+}
+
+section[aria-label="Mensaje de confirmación"] {
+    border-radius: 0.75rem;
+    padding: 0.9rem 1rem;
+    margin-bottom: 1.2rem;
+    background-color: #d1e7dd;
+    border: 1px solid #badbcc;
+    color: #0f5132;
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    color: #f0fff8;
+    background: #0f5132;
+    margin-top: 2rem;
+    font-size: 0.9rem;
+}
+
+
+@media (max-width: 768px) {
+    main {
+        margin: 1.5rem 1rem;
+        padding: 1.5rem;
+    }
+
+    form {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 1.5rem;
+    }
+}

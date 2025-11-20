@@ -1,0 +1,17 @@
+CREATE DATABASE mi_sitio
+  CHARACTER SET utf8mb4
+  COLLATE utf8mb4_unicode_ci;
+
+USE mi_sitio;
+
+CREATE TABLE informacion (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  nombre VARCHAR(50) NOT NULL,
+  apellido VARCHAR(50) NOT NULL,
+  telefono VARCHAR(20) NOT NULL,
+  genero ENUM('Masculino','Femenino','Otro') NOT NULL,
+  edad TINYINT UNSIGNED NOT NULL,
+  correo VARCHAR(100) NOT NULL,
+  mensaje TEXT NOT NULL,
+  fecha_registro TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
