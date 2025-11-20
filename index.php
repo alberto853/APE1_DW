@@ -21,7 +21,7 @@
             <h2 id="titulo-biografia">Sobre mí</h2>
             <article>
                 <figure>
-                    <img src="imagenes/foto.jpg" alt="Foto de mi perfil" width="200">
+                    <img src="imagenes/foto.png" alt="Foto de mi perfil" width="200">
                     <figcaption>Este soy yo.</figcaption>
                 </figure>
 
